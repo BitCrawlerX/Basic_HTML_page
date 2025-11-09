@@ -1,0 +1,97 @@
+/* Reset some default spacing */
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* Basic body styling */
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Gradient background */
+.page-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 55%, #fad0c4 100%);
+  z-index: -1;
+}
+
+/* Center everything */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Header styles */
+.site-header {
+  margin-bottom: 30px;
+}
+
+.site-title {
+  font-size: 2.5em;
+  color: #222;
+}
+
+.site-subtitle {
+  font-size: 1.2em;
+  color: #555;
+}
+
+/* Profile image styling */
+.avatar {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #db4d0b;
+  box-shadow: 0 0 15px rgba(11, 201, 160, 0.507);
+  margin-bottom: 10px;
+}
+
+/* Biography section */
+.biography {
+  margin-top: 10px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 12px;
+  border-radius: 50px;
+}
+
+/* Navigation links */
+.profile-links ul {
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.profile-links li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.profile-links a {
+  text-decoration: none;
+  color: #ff6f61;
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #666;
+}
